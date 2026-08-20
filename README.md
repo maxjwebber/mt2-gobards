@@ -1,2 +1,3 @@
-# mt2-gobards
-A clan mod for Monster Train 2
+# Gobards
+
+A clan mod for MT2
